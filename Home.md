@@ -2,4 +2,4 @@
 
 The real time search engine for Cosmos [WIP]
 
-Link: [search.opengenus.org](search.opengenus.org)
+Link: [search.opengenus.org](http://search.opengenus.org)
