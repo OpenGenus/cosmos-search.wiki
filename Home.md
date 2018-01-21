@@ -35,11 +35,11 @@ Let us know if you would like to be a maintainer and we will review and add you 
 
 The success of our vision depends on you. Even a small contribution helps. All forms of contributions are highly welcomed and valued.
 
-When you contribute, your name with a link (if available) is added to our [**contributors list**]().
+When you contribute, your name with a link (if available) is added to our [**contributors list**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors).
 
 You can contribute by writing code, documentation, making Cosmos search friendly and many others. There are endless possibilities.
 
-You might, also, like to take a look at our [Ideas List](). You can take up a task from the list or suggest your own. Open a pull request to indicate the work you are doing. 
+You might, also, like to take a look at our [Ideas List](https://github.com/OpenGenus/cosmos-search/wiki/Idea-List). You can take up a task from the list or suggest your own. Open a pull request to indicate the work you are doing. 
 
 Feel free to discuss anything with us. 💭 
 
