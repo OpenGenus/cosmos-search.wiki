@@ -60,10 +60,9 @@ This project uses a number of open source projects:
  	```
 2.  Install local dependencies
 
-        ```
+       ```
         pip install -r requirements.txt
-        ```
-
+       ```
 3. Go inside main Django app 
 
 	```
