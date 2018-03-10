@@ -33,9 +33,9 @@ The average time to setup Cosmos-Search locally has been reported to be :bullett
 
 6. Copy the .env.example file to .env and supply values for the required variables using the following command :running_man: :
 
-       ```
-       cp .env.example .env
-       ```
+      ```
+        cp .env.example .env
+      ```
 
 7. Collect static files using :books: :
 
