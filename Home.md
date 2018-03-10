@@ -1,13 +1,13 @@
-# Cosmos Search
+# Cosmos Search :tada: 
 
-This is the real-time code search engine for all. We aim to revolutionize the way people interact and search for code. This is evident in our on-going work. Cosmos Search is privacy-focussed as we do not store any data. 
+:tada: This is the real-time code search engine for all. We aim to revolutionize the way people interact and search for code. This is evident in our on-going work. Cosmos Search is privacy-focussed as we do not store any data. 
 
 Some of our **core beliefs** that drive the development of this search engine:
 
-* Searching is more of a social act.
-* The Divide between programming languages and native languages must be minimized. 
-* Time spend on searching must be minimized.
-* Time spend on learning, discussing and socializing must be maximized. 
+* Searching is more of a social act. :family_man_woman_girl_boy: 
+* The Divide between programming languages and native languages must be minimized. :bridge_at_night: 
+* Time :clock1: spent on searching must be minimized. 
+* Time spend on learning :book:, discussing :thought_balloon: and :woman_playing_water_polo: socializing :man_playing_water_polo: must be maximized. 
 
 Link: [**search.opengenus.org**](http://search.opengenus.org)
 
@@ -18,10 +18,13 @@ This is the official search tool for cosmos, a library of every algorithm and da
 [![Build Status](https://travis-ci.org/OpenGenus/cosmos-search.svg?branch=master)](https://travis-ci.org/OpenGenus/cosmos-search.svg?branch=master)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
+## You can run Cosmos-Search locally :tada: 
+
+Follow [this wonderful guide](https://github.com/OpenGenus/cosmos-search/wiki/Installation_guide) :sparkles:  to install [this magical search engine](https://github.com/OpenGenus/cosmos-search) and get started in **2 minutes**. 
 
 ## Maintainers
 
-This is a very ambitious project based on a massive collaboration and to keep the quality intact and drive the vision in the proper direction, we have maintainers.
+This is a very ambitious project based on a massive collaboration :family_man_woman_girl_boy:  and to keep the quality intact and drive the vision in the proper direction, we have maintainers.
 
 > Maintainers are your friends forever. They are vastly different from moderators.
 
@@ -42,55 +45,6 @@ You can contribute by writing code, documentation, making Cosmos search friendly
 You might, also, like to take a look at our [Ideas List](https://github.com/OpenGenus/cosmos-search/wiki/Idea-List). You can take up a task from the list or suggest your own. Open a pull request to indicate the work you are doing. 
 
 Feel free to discuss anything with us. 💭 
-
-### Technologies Used
-
-This project uses a number of open source projects:
-
-* [Django](https://www.djangoproject.com/) - Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
-* [Bootstrap](https://getbootstrap.com/) - Responsive frontend framework
-* [Heroku](https://www.heroku.com/) - Webapp deployed here
-* [Travis](travis-ci.org) - Continuous Integration of the project
-
-## Run this search engine locally
-
-1. Clone this repository using
-	```
-	$ git clone https://github.com/OpenGenus/cosmos-search.git
- 	```
-2.  Install local dependencies
-
-       ```
-        pip install -r requirements.txt
-       ```
-3. Go inside main Django app 
-
-	```
-	$ cd cosmos-search
-	```
-
-4. Collectstatic files using
-	```
-	$ python manage.py collectstatic
-	```
-
-5. Migrating files using
-	```
-    $ python manage.py migrate
-	```
-
-6. Run the app
-	```
-	$ python manage.py runserver
-	```
-	
-7. View the locally built site
-	```
-	localhost:8000
-	```
-To run the web app in Debug mode set the DEBUG environment variable.
-In Linux, run the `export DEBUG=True` command in the terminal.
-
 
 ## License
 
