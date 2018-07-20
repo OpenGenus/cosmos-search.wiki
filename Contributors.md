@@ -2,7 +2,7 @@
 
 > Every work is great only because of its contributors
 
-| [**Contributors :family_woman_boy_boy:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors/contributors-1) | [**Interns :dancer:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors/interns) | [**Maintainers :man_office_worker:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors/maintainers) |
+| [**Contributors :family_woman_boy_boy:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors#contributors-1) | [**Interns :dancer:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors#interns) | [**Maintainers :man_office_worker:**](https://github.com/OpenGenus/cosmos-search/wiki/Contributors#maintainers) |
 |:---:|:---:|:---:|
 
 To join our community, sign up at [our Discussion forum](https://discourse.opengenus.org/) and let us know your interests :sparkles: so we can help you better. 
